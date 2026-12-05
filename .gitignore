@@ -2,3 +2,5 @@ ClimateData*
 .venv
 climate_watch_backup.sql
 test.ipynb
+.env
+additional_data/*
